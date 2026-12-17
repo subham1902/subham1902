@@ -31,7 +31,7 @@ I'm **Subham Panigrahi** â€” an **AI Systems & Full-Stack Engineer** focuse
 | [**JERA (Audit Anomaly Engine)**](https://github.com/subham1902/journal-entry-anomaly-detection) | **Forensic Financial Audit** â€” Flags ledger fraud using 13 SA/ISA 240 rules, Benford's Law digit tests & Isolation Forest ML across 12 engineered features. | `Python` `Flask` `scikit-learn` `SQLite` | [**Live App**](https://journal-entry-anomaly-detection.vercel.app) |
 | [**Health-Matrix**](https://github.com/subham1902/Health-Matrix) | **Integrative Health & Med Safety** â€” Compares Allopathy, Homeopathy & Herbal protocols with Gemini AI symptom analysis & medication interaction checks. | `React 19` `TypeScript` `Vite` `Gemini AI` | `Local App` |
 | [**BCDSS (Breast Cancer Triage)**](https://github.com/subham1902/breast-cancer-prediction) | **Clinical Decision-Support App** â€” Benchmarks 6 scikit-learn classifiers by F1-score on FNA cell-nucleus metrics with history tracking & CSV audit export. | `Python` `Flask` `scikit-learn` `SQLite` | [**Live App**](https://breast-cancer-prediction-smoky.vercel.app) |
-| [**The-Always-Becoming**](https://github.com/subham1902/The-Always-Becoming) | **Systems-Thinking Editorial Platform** â€” Interactive long-form essays on mental models, leadership & consistency with Aurora UI & Motion design. | `React 19` `TypeScript` `Motion` `Tailwind CSS` | `Local App` |
+| [**The-Always-Becoming**](https://github.com/subham1902/The-Always-Becoming) | **Systems-Thinking Editorial Platform** â€” Interactive long-form essays on mental models, leadership & consistency with Aurora UI & Motion design. | `React 19` `TypeScript` `Motion` `Tailwind CSS` | [**Live Site**](https://thealwaysbecoming.com) |
 
 ---
 
